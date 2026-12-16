@@ -1,0 +1,7 @@
+term,estimate,se_hc3,ci_low,ci_high,p_value
+Intercept,13.76294,0.02408,13.71574,13.81013,0.0
+"C(epitope_species, Treatment('CMV'))[T.EBV]",-0.15016,0.03577,-0.22026,-0.08005,3e-05
+"C(epitope_species, Treatment('CMV'))[T.InfluenzaA]",-0.25875,0.04562,-0.34817,-0.16933,0.0
+"C(epitope_species, Treatment('CMV'))[T.SARS-CoV-2]",-0.13247,0.03752,-0.20601,-0.05894,0.00041
+"C(gene, Treatment('TRA'))[T.TRB]",0.82751,0.02738,0.77384,0.88118,0.0
+"C(mhc_class, Treatment('MHCI'))[T.MHCII]",0.088,0.07487,-0.05875,0.23475,0.23986

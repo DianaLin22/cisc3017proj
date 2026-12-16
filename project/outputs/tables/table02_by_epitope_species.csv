@@ -1,0 +1,9 @@
+Epitope species,n_records,n_unique_cdr3,cdr3_len_mean,cdr3_len_sd,cdr3_len_median,pct_TRB,pct_MHCII,pct_score_ge1,dataset
+CMV,12368,11410,14.22,1.93,14.0,59.4,0.93,5.75,inclass
+EBV,3894,3001,14.01,1.79,14.0,56.52,0.0,8.81,inclass
+InfluenzaA,3113,2319,13.95,1.79,13.0,72.66,11.18,10.47,inclass
+SARS-CoV-2,3308,3081,14.13,1.89,14.0,58.92,8.8,7.5,inclass
+CMV,35598,30967,14.23,1.94,14.0,58.77,0.95,5.56,outclass
+EBV,11265,7501,14.06,1.81,14.0,57.77,0.0,9.53,outclass
+InfluenzaA,8816,5901,13.95,1.75,13.0,72.75,10.73,10.71,outclass
+SARS-CoV-2,9332,8298,14.09,1.87,14.0,59.19,9.52,8.09,outclass

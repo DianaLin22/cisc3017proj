@@ -1,0 +1,9 @@
+metric,value
+R2,0.04634
+Adj_R2,0.0461
+n,20091.0
+Breusch_Pagan_p,0.00632
+Residual_normaltest_p,0.0
+Max_VIF,1.13713
+Residual_skew,0.47385
+Residual_kurtosis,2.43483

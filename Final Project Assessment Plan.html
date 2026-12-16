@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<!-- saved from url=(0094)https://ummoodle.um.edu.mo/pluginfile.php/2190257/mod_resource/content/1/CISC3017_Project.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Final Project Assessment Plan</title>
+<style>
+  :root {
+    --border: #333333;
+    --accent: #1f4e79;
+    --bg: #ffffff;
+    --card: #ffffff;
+    --light: #f7f9fc;
+    --text: #111111;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 32px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    font-size: 20px;
+    line-height: 1.45;
+  }
+
+  h1 {
+    font-size: 36px;
+    text-align: center;
+    margin: 0 0 8px;
+  }
+
+  .subtitle {
+    text-align: center;
+    font-size: 21px;
+    color: #444444;
+    margin-bottom: 32px;
+  }
+
+  .categories {
+    display: flex;
+    gap: 22px;
+    align-items: stretch;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .category {
+    flex: 1 1 340px;
+    min-width: 320px;
+    border: 3px solid var(--border);
+    border-radius: 18px;
+    padding: 22px;
+    background: var(--card);
+  }
+
+  .category h2 {
+    font-size: 26px;
+    margin: 0 0 14px;
+    text-align: center;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 12px;
+    line-height: 1.25;
+  }
+
+  .category h3 {
+    font-size: 21px;
+    margin: 18px 0 10px;
+    color: var(--accent);
+    text-align: center;
+  }
+
+  .step {
+    background: var(--light);
+    border-left: 7px solid var(--accent);
+    padding: 14px 16px;
+    margin: 12px 0;
+    border-radius: 10px;
+    font-size: 19px;
+  }
+
+  .step strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #000000;
+  }
+
+  .common {
+    margin-top: 34px;
+    border: 3px solid var(--border);
+    border-radius: 18px;
+    padding: 26px;
+    background: #ffffff;
+  }
+
+  .common h2 {
+    font-size: 28px;
+    text-align: center;
+    margin: 0 0 22px;
+  }
+
+  .common-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .common-item {
+    flex: 1 1 280px;
+    background: var(--light);
+    border-radius: 12px;
+    padding: 18px;
+    font-size: 19px;
+  }
+
+  .common-item strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+
+  .grading {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 24px;
+    flex-wrap: wrap;
+  }
+
+  .grade-box {
+    flex: 1 1 220px;
+    text-align: center;
+    border: 3px solid var(--accent);
+    border-radius: 14px;
+    padding: 20px;
+    background: #ffffff;
+  }
+
+  .grade-box .pct {
+    font-size: 38px;
+    font-weight: bold;
+    color: var(--accent);
+    line-height: 1.1;
+  }
+
+  .grade-box .label {
+    font-size: 20px;
+    margin-top: 8px;
+  }
+
+  .note {
+    margin-top: 28px;
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.55;
+    padding: 18px;
+    border: 2px dashed #888888;
+    border-radius: 12px;
+    background: #fafafa;
+  }
+</style>
+</head>
+<body>
+
+  <h1>Final Project Assessment Plan</h1>
+  <div class="subtitle">
+    Groups of at most 5 students · Three parallel categories · Equal score ceiling
+  </div>
+
+  <div class="categories">
+
+    <div class="category">
+      <h2>Category 1<br>Machine Learning Project</h2>
+      <h3>Three progressive steps</h3>
+
+      <div class="step">
+        <strong>Step 1: Baseline reproduction</strong>
+        In-class dataset; data cleaning, feature encoding, train/validation/test split, model training, metric evaluation, and interpretation.
+      </div>
+
+      <div class="step">
+        <strong>Step 2: Cross-dataset transfer</strong>
+        Out-of-class dataset; field alignment, label mapping, preprocessing harmonization, and distribution shift; report generalization changes.
+      </div>
+
+      <div class="step">
+        <strong>Step 3: Method improvement + validation</strong>
+        Modify the model, add features, adjust the training strategy, or introduce a new method; fairly compare with the transfer baseline on the out-of-class dataset.
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Category 2<br>Biostatistics Project</h2>
+      <h3>Three progressive steps</h3>
+
+      <div class="step">
+        <strong>Step 1: Baseline reproduction</strong>
+        In-class dataset; descriptive statistics, hypothesis testing, regression or association analysis, confidence intervals, effect sizes, assumption checks, and post-hoc tests.
+      </div>
+
+      <div class="step">
+        <strong>Step 2: Cross-dataset transfer</strong>
+        Out-of-class statistical dataset; missing values, confounders, variable definition differences, and re-built statistical tests; re-evaluate the method.
+      </div>
+
+      <div class="step">
+        <strong>Step 3: Method improvement + validation</strong>
+        Add covariates, stratified analysis, adjustment strategies, model extension, or a more appropriate statistical method; validate on the out-of-class dataset.
+      </div>
+    </div>
+
+    <div class="category">
+      <h2>Category 3<br>Clinical TCR Data Project</h2>
+      <h3>Unrestricted methods and research questions</h3>
+
+      <div class="step">
+        <strong>Dataset</strong>
+        Clinical TCR dataset.
+      </div>
+
+      <div class="step">
+        <strong>Examples</strong>
+        Classification, clustering, network analysis, HLA association, immune repertoire features, and cross-reactivity prediction.
+      </div>
+
+      <div class="step">
+        <strong>Requirements</strong>
+        Justify biological significance, method–question fit, clinical data compliance, and reproducibility. Not required to follow the same three progressive steps, but must show a clear question, reasonable pipeline, sufficient validation, and honest limitations.
+      </div>
+    </div>
+
+  </div>
+
+  <div class="common">
+    <h2>Common Submission and Grading</h2>
+
+    <div class="common-grid">
+      <div class="common-item">
+        <strong>Report format</strong>
+        PDF or Word
+      </div>
+      <div class="common-item">
+        <strong>Code</strong>
+        Runnable code with fixed random seeds, instructions, and dependencies
+      </div>
+      <div class="common-item">
+        <strong>Figures</strong>
+        At least 3 informative figures
+      </div>
+      <div class="common-item">
+        <strong>Contribution statement</strong>
+        For each group member
+      </div>
+    </div>
+
+    <div class="grading">
+      <div class="grade-box">
+        <div class="pct">30%</div>
+        <div class="label">Methodology</div>
+      </div>
+      <div class="grade-box">
+        <div class="pct">30%</div>
+        <div class="label">Experimental rigor</div>
+      </div>
+      <div class="grade-box">
+        <div class="pct">40%</div>
+        <div class="label">Visualization and discussion</div>
+      </div>
+    </div>
+
+    <div class="note">
+      All three categories have the same score ceiling. No category receives extra points or a higher ceiling because of data source or method type. An A grade is possible in any category with sufficient independent thinking, workload, methodological rigor, experimental completeness, reproducibility, and depth of discussion.
+    </div>
+  </div>
+
+
+</body></html>
