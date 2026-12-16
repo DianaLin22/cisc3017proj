@@ -1,0 +1,17 @@
+source_field,field,inclass_dtype,outclass_dtype,inclass_missing_raw,outclass_missing_raw,inclass_missing_pairs,outclass_missing_pairs,outonly_missing_pairs,tcr_disjoint_missing_pairs,shared_pairs,discordant_first_values
+Gene,gene,str,str,0,0,0,0,0,0,20091,0
+CDR3,cdr3,str,str,0,0,0,0,0,0,20091,0
+V,v,str,str,0,1,0,1,1,1,20091,198
+J,j,str,str,238,641,207,525,318,300,20091,6
+Species,species,str,str,0,0,0,0,0,0,20091,0
+MHC A,mhc_a,str,str,0,0,0,0,0,0,20091,176
+MHC B,mhc_b,str,str,0,0,0,0,0,0,20091,0
+MHC class,mhc_class,str,str,0,0,0,0,0,0,20091,0
+Epitope,epitope,str,str,0,0,0,0,0,0,20091,0
+Epitope gene,epitope_gene,str,str,20,46,13,28,15,14,20091,3
+Epitope species,epitope_species,str,str,0,0,0,0,0,0,20091,0
+Reference,reference,str,str,551,1469,0,0,0,0,20091,402
+Method,method,str,str,0,0,0,0,0,0,20091,1215
+Meta,meta,str,str,0,0,0,0,0,0,20091,911
+CDR3fix,cdr3fix,str,str,0,0,0,0,0,0,20091,245
+Score,score,int64,int64,0,0,0,0,0,0,20091,141

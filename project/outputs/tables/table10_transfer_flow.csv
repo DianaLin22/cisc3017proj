@@ -1,0 +1,5 @@
+dataset,source_rows,four_virus_rows,excluded_as_seen_rows,eligible_rows,duplicate_rows_removed,n_pairs,n_unique_tcr,n_epitopes,n_nonmissing_references,flagged_nonstandard_cdr3
+inclass,24275,22683,0,22683,2592,20091,19129,557,87,0
+outclass,69359,65011,0,65011,11041,53970,49669,739,101,0
+outonly,69359,65011,29366,35645,1766,33879,32186,681,94,0
+tcr_disjoint,69359,65011,32087,32924,1331,31593,30501,666,89,0
