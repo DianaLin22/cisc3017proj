@@ -1,4 +1,4 @@
-# cisc3017proj# CISC3017 Project Plan
+# CISC3017 Project Plan
 
 - **类别**：Category 2 — Biostatistics Project
 - **研究问题**：四大病毒表位（CMV、EBV、InfluenzaA、SARS-CoV-2）特异性 TCR 的 CDR3 长度是否存在差异？这些差异能否由链类型（TRA/TRB）、MHC class、V 基因家族等协变量解释？
